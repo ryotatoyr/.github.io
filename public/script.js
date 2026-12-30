@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
       title: "ハッカソン受賞作品",
       content: `
                     <div class="space-y-4">
-                        <p><strong>概要:</strong> 2025年7月に開催された「Progateハッカソン Powered by AWS」に参加。サーフィンに関するデータ分析モバイルアプリケーションを開発し、サポート企業のエムスリー株式会社様より企業賞を受賞しました。</p>
+                        <p><strong>概要:</strong> 2025年7月に開催された「Progateハッカソン Powered by AWS」に参加。気温・運動量・曜日から1日の飲み物代を予測して通知する節約アプリ「ホットスタッパー」を開発し、サポート企業のエムスリー株式会社様より企業賞を受賞しました。</p>
                         <p><strong>URL:</strong> <a href="https://topaz.dev/projects/c7e9f92c815ead6e0b2d" target="_blank" class="text-indigo-600 hover:underline">Topazプロジェクトページ</a> / <a href="https://github.com/progate-surfing-hackathon" target="_blank" class="text-indigo-600 hover:underline">GitHub</a></p>
                         <p><strong>担当範囲:</strong> チームの一員として、データベース移行、フロントエンド実装、バックエンド開発と複数の領域を担当しましたが、<strong>特にPythonとAWS Lambdaを用いたデータ分析バックエンド機能の開発に主軸を置いて貢献しました。</strong></p>
                         <p><strong>使用技術:</strong> Python, Flutter, Dart, Prisma, AWS Lambda, RDS</p>
@@ -46,14 +46,15 @@ document.addEventListener("DOMContentLoaded", () => {
       title: "授業での数値計算・データ分析",
       content: `
                     <div class="space-y-4">
-                        <p><strong>概要:</strong> 大学の講義にて、研究活動で用いられるプログラミングを学習。Runge-Kutta法による数値積分、再解析データの圧縮・可視化、最小二乗法による震源推定など、地球惑星科学分野の課題解決にプログラミングを活用しました。</p>
-                        <p><strong>使用技術:</strong> Python, Numpy, Pandas, Scikit-learn, Matplotlib, Fortran</p>
-                        <p><strong>制作期間:</strong> 2024年10月～現在</p>
+                        <p><strong>概要:</strong> 大学の講義にて、研究活動で用いられるプログラミングを学習。Runge-Kutta法による数値積分、再解析データの圧縮・可視化、最小二乗法による震源推定、気象レーダーや雨滴・エアロゾルの観測データの解析など、地球惑星科学分野の課題解決にプログラミングを活用しました。</p>
+                        <p><strong>使用技術:</strong> Python, NumPy, Pandas, xarray, Cartopy, Scikit-learn, Matplotlib, Fortran</p>
+                        <p><strong>制作期間:</strong> 2024年10月～2026年1月</p>
                         <div>
                             <h4 class="font-semibold text-lg mt-4 mb-2">実装した主な機能</h4>
                             <ul class="list-disc list-inside space-y-2 text-stone-600">
                                 <li><strong>気候データ可視化:</strong> 赤道帯域の風速分布や気候現象の相関解析を実装し、研究で使用される高品質な可視化を実現</li>
                                 <li><strong>数値積分シミュレーション:</strong> Runge-Kutta法を用いた微分方程式の数値解法で、パラメータ変化による解の振る舞いをアニメーション化</li>
+                                <li><strong>気象観測データの解析:</strong> 気象レーダーの降水強度とエコー頂高度の描画・アニメーション化、雨滴の粒径分布と降水強度の計算、エアロゾルの粒径分布の解析を実装</li>
                                 <li><strong>データ分析・統計処理:</strong> 大量の気候データから有意な相関や傾向を抽出する統計解析手法を実装</li>
                             </ul>
                         </div>
@@ -128,6 +129,23 @@ document.addEventListener("DOMContentLoaded", () => {
                         <div class="mt-6">
                           <h4 class="font-semibold text-lg mb-3">学んだこと</h4>
                           <p>このインターンシップを通じて、初めてAI agentの開発を体験しました。Google ADKを用いたLLMを用いた機能・プロダクトの開発は、ブラックボックス的な内部処理の中でアウトプットが安定しない問題がありました。ワークフローの設計や確率計算メソッドの分割・プロンプトの工夫により、どうすればロジカルに安定したアウトプットを実現できるかを学びました。また、実際のチーム開発でのGitフローの重要性、コードレビューの価値、そしてLLMを活用したアプリケーション開発の実践的なスキルを身につけました。</p>
+                        </div>
+                    </div>
+                `,
+    },
+    {
+      title: "雪結晶画像の分類・検出",
+      content: `
+                    <div class="space-y-4">
+                        <p><strong>概要:</strong> 大学の課題で、雪結晶の画像から霰（あられ）と雪片を見分けるプログラムに取り組みました。配布されたコードをもとに、評価や学習の処理を実装しています。</p>
+                        <p><strong>使用技術:</strong> Python, OpenCV, Scikit-learn, Ultralytics YOLO, uv, Ruff</p>
+                        <p><strong>制作期間:</strong> 2026年1月～2月</p>
+                        <div>
+                            <h4 class="font-semibold text-lg mt-4 mb-2">取り組んだこと</h4>
+                            <ul class="list-disc list-inside space-y-2 text-stone-600">
+                                <li><strong>分類:</strong> 画像の特徴量を使ったランダムフォレストについて、交差検証と、正解率・適合率・再現率・F1スコアの集計を実装</li>
+                                <li><strong>物体検出:</strong> YOLOの学習と評価を5分割の交差検証で行い、回転や反転などのデータ拡張を設定</li>
+                            </ul>
                         </div>
                     </div>
                 `,
